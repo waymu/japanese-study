@@ -3,13 +3,13 @@
 Interactive editions of four Japanese textbooks for English-speaking learners, on one static site (switch books in the
 top bar; each book's home starts with a shelf of all four and 続きから Continue):
 
-- **N2** — *TRY! 日本語能力試験 N2* (14 chapters, 139 grammar points; the book prints English): https://huangwaylon.github.io/n2/
+- **N2** — *TRY! 日本語能力試験 N2* (14 chapters, 139 grammar points; the book prints English): https://waymu.github.io/japanese-study/
 - **N1** — *TRY! 日本語能力試験 N1* (10 chapters, 123 points), transcribed from the Chinese edition; its Chinese is not
-  reproduced and all its English is generated: https://huangwaylon.github.io/n2/n1/
+  reproduced and all its English is generated: https://waymu.github.io/japanese-study/n1/
 - **Q1** — *4技能でひろがる 中級日本語カルテット I / Quartet I* (lessons 1–6, 55 grammar notes, 初級文法チェック ①–⑦,
-  漢字チャレンジ ①–⑫): https://huangwaylon.github.io/n2/q1/
+  漢字チャレンジ ①–⑫): https://waymu.github.io/japanese-study/q1/
 - **Q2** — *Quartet II* (lessons 7–12, 65 grammar notes, 上級へのチャレンジ ①–⑧, 漢字チャレンジ ⑬–㉔):
-  https://huangwaylon.github.io/n2/q2/
+  https://waymu.github.io/japanese-study/q2/
 
 The TRY books are JLPT grammar books (見本文 → grammar points → practice → まとめの問題); the Quartet books are
 four-skills courses (読む・書く・話す・聞く per lesson: readings with the book's line numbers, grammar notes, reading
